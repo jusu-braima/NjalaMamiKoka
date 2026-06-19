@@ -1,0 +1,2 @@
+<?php http_response_code((int)($_GET['code']??500)); ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Application error</title><link rel="stylesheet" href="assets/styles.css"></head><body><main class="wrap content-section"><div class="empty-state"><h1>Something went wrong</h1><p>Please return to the application and try again.</p><a class="button primary" href="./">Return home</a></div></main></body></html>

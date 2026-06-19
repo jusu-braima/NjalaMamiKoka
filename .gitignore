@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.vercel/
+.env.local
+.env
+config/local.php
+uploads/avatars/*
+uploads/portfolio/*
+uploads/products/*
+!uploads/avatars/.gitkeep
+!uploads/portfolio/.gitkeep
+!uploads/products/.gitkeep
+*.log
